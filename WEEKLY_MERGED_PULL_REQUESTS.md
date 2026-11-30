@@ -1,5 +1,5 @@
-## [weekly-2026.11.23] - 2026-11-16
+## [weekly-2026.11.30] - 2026-11-23
 
 ### 📚 Documentation
 
-- *(changelog)* Update changelog (#51)
+- *(changelog)* Update changelog (#52)
