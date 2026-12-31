@@ -51,7 +51,7 @@ describe("parseInputs", () => {
   it("parses explicit repository, multiple allowed paths, merge method, and approval body", () => {
     const inputs = parseInputs(
       inputReader({
-        repository: "y-writings/pr-seal-action",
+        repository: "yororaji/pr-seal-action",
         "pull-request-number": "7",
         "expected-author": "app/pr-creator",
         "allowed-paths": "CHANGELOG.md\ndocs/releases.md\n",
@@ -64,9 +64,9 @@ describe("parseInputs", () => {
     );
 
     expect(inputs.repository).toEqual({
-      owner: "y-writings",
+      owner: "yororaji",
       repo: "pr-seal-action",
-      value: "y-writings/pr-seal-action",
+      value: "yororaji/pr-seal-action",
     });
     expect(inputs.allowedPaths).toEqual(["CHANGELOG.md", "docs/releases.md"]);
     expect(inputs.mergeMethod).toBe("rebase");

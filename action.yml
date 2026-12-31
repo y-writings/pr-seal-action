@@ -1,6 +1,6 @@
 name: pr-seal-action
 description: Verify a pull request, approve the verified head, and optionally enable auto-merge or merge it.
-author: y-writings
+author: yororaji
 
 inputs:
   repository:
