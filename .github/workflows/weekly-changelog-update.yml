@@ -40,7 +40,7 @@ jobs:
 
       - name: Create weekly CalVer tag through GitHub API
         id: calver-tag
-        uses: y-writings/calver-beacon-action@0ba68eee60be71b3549212bf896fac07df928d4d
+        uses: yororaji/calver-beacon-action@0ba68eee60be71b3549212bf896fac07df928d4d
         with:
           calver_date: ${{ inputs.calver_date }}
           tag_prefix: weekly-
